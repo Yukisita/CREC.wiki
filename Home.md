@@ -1,2 +1,2 @@
-Welcome to the CREC wiki!
-CRECのWikiにようこそ！
+Welcome to the CREC wiki!  
+CRECのWikiにようこそ！  
